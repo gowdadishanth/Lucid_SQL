@@ -1,0 +1,10 @@
+{
+  "description": "Business teams ask questions in plain English and get transparent, validated analytics through governed metrics, with clarification when requests are ambiguous.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

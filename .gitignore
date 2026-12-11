@@ -1,0 +1,14 @@
+.venv/
+.env
+.streamlit/secrets.toml
+*.duckdb
+*.duckdb.wal
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db
+backend/evaluation/last_run.json
